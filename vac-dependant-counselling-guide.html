@@ -67,6 +67,8 @@
   .src a{color:var(--accent)}
   .who{display:block;font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--node-light)}
   .script{font-style:italic;border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:0;color:var(--text)}
+  .badge{display:inline-block;font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .pref{font-size:.93rem;margin-bottom:14px}
 </style>
 </head>
 <body>
@@ -92,9 +94,10 @@
 
   <section class="card">
     <h2>The options</h2>
+    <p class="pref"><b>Option A is the preferred route.</b> Option B is the backup if Medavie will not reimburse a counsellor who is not registered.</p>
     <div class="tabs" role="tablist">
-      <button role="tab" id="tA" aria-controls="pA" aria-selected="true">A. Claim with receipts<small>Andrea pays, Dad claims</small></button>
-      <button role="tab" id="tB" aria-controls="pB" aria-selected="false">B. Direct billing<small>Andrea's counsellor registers</small></button>
+      <button role="tab" id="tA" aria-controls="pA" aria-selected="true">A. Claim with receipts <span class="badge">Preferred</span><small>Andrea pays, Dad claims</small></button>
+      <button role="tab" id="tB" aria-controls="pB" aria-selected="false">B. Direct billing<small>Backup: Andrea's counsellor registers</small></button>
     </div>
     <div class="panel" id="pA" role="tabpanel" aria-labelledby="tA">
       <div class="progress"><i></i></div><div class="count"></div>
@@ -104,7 +107,7 @@
     <div class="panel" id="pB" role="tabpanel" aria-labelledby="tB" hidden>
       <div class="progress"><i></i></div><div class="count"></div>
       <button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Andrea</span>Ask the counsellor to register with Medavie Blue Cross<span class="d">Provider line: 1-888-261-4033, or the online Provider Application form. Medavie lists no fee to register.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Counsellor</span>Confirm an RCC qualifies<span class="d">Medavie checks credentials against VAC's criteria. Approval papers arrive by mail in about two weeks.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Dad</span>Get pre-authorization<span class="d">Same call as in Option A, with the letter.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Counsellor</span>Bill VAC directly<span class="d">Using Dad's VAC card number. Andrea stops paying up front and there are no receipts to send.</span></span></button>
-      <div class="note"><b>Why this is worth asking for:</b> it suits sessions every two weeks, and it removes the risk that a non-registered counsellor is refused. Option A can start at the same time.</div>
+      <div class="note"><b>When to use this:</b> only if Option A is refused because the counsellor is not registered. Option A stays the first choice.</div>
     </div>
   </section>
 
