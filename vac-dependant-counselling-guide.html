@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My counselling and my father's VAC benefits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff; --text:#303e44; --accent:#475f6a; --node-light:#6b8a96;
+    --accent-light:rgba(71,95,106,0.08); --accent-mid:rgba(71,95,106,0.18);
+    --line:rgba(71,95,106,0.2); --font:'Asap',sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--font)}
+  main{max-width:760px;margin:0 auto;padding:32px 22px 64px}
+  h1{font-size:1.45rem;font-weight:600;letter-spacing:-0.01em;line-height:1.25;margin:0 0 4px}
+  h2{font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+  p{margin:0 0 10px}
+  b{font-weight:600}
+  .sub{color:var(--accent);font-style:italic;font-size:.9rem;margin-bottom:26px}
+  .card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:16px;
+    box-shadow:0 4px 24px rgba(48,62,68,0.06)}
+  .situation{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+  .pill{background:var(--accent-light);border-radius:10px;padding:10px 12px;font-size:.93rem}
+  .pill b{display:block;color:var(--accent);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+  .gate{border:1px dashed var(--accent);box-shadow:none;background:var(--accent-light)}
+  .gate h2{color:var(--text)}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .tabs button{flex:1 1 170px;text-align:left;padding:11px 14px;border-radius:10px;cursor:pointer;
+    border:1px solid var(--line);background:var(--bg);color:var(--text);font:600 .95rem var(--font);
+    transition:background .2s,border-color .2s}
+  .tabs button small{display:block;color:var(--accent);font-size:.78rem;font-weight:400}
+  .tabs button:hover{background:var(--accent-light)}
+  .tabs button[aria-selected="true"]{background:var(--text);border-color:var(--text);color:#fff}
+  .tabs button[aria-selected="true"] small{color:rgba(255,255,255,.75)}
+  .tabs button:focus-visible,.step:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .panel{counter-reset:s}
+  .panel[hidden]{display:none}
+  .step{display:flex;gap:14px;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;
+    background:none;border:0;border-top:1px solid rgba(71,95,106,0.12);padding:13px 0}
+  .step:first-of-type{border-top:0}
+  .box{flex:0 0 30px;height:30px;border-radius:50%;border:1.5px solid var(--accent);
+    display:grid;place-items:center;font-size:0;transition:background .2s}
+  .box::before{counter-increment:s;content:counter(s);font-size:.8rem;font-weight:600;color:var(--accent)}
+  .step[aria-pressed="true"] .box{background:var(--accent)}
+  .step[aria-pressed="true"] .box::before{content:"\2713";color:#fff}
+  .step[aria-pressed="true"] .t{opacity:.45}
+  .t{font-weight:600}
+  .d{display:block;color:var(--accent);font-size:.9rem;font-weight:400;line-height:1.5}
+  .progress{height:3px;background:var(--accent-mid);border-radius:99px;overflow:hidden;margin:2px 0 6px}
+  .progress i{display:block;height:100%;width:0;background:var(--text);transition:width .2s}
+  .count{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);opacity:.75}
+  .note,.caution{background:var(--accent-light);border-left:3px solid var(--node-light);border-radius:0 10px 10px 0;
+    padding:10px 14px;font-size:.9rem;margin-top:14px}
+  .caution{border-left-color:var(--text)}
+  table{width:100%;border-collapse:collapse;font-size:.93rem}
+  td{padding:9px 4px;border-top:1px solid rgba(71,95,106,0.12);vertical-align:top}
+  tr:first-child td{border-top:0}
+  td:last-child{white-space:nowrap;font-weight:600;text-align:right}
+  ul{margin:4px 0 0;padding-left:20px}
+  li{margin-bottom:6px}
+  li::marker{color:var(--node-light)}
+  .src{font-size:.78rem;color:var(--accent);opacity:.85}
+  .src a{color:var(--accent)}
+  .who{display:block;font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--node-light)}
+  .script{font-style:italic;border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:0;color:var(--text)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Getting my counselling covered through my father's VAC benefits</h1>
+  <p class="sub">My plan. Tap an option, then tick off the steps.</p>
+
+  <section class="card">
+    <h2>Where things stand</h2>
+    <div class="situation">
+      <div class="pill"><b>Me</b>Adult child in BC, counselling every 2 weeks</div>
+      <div class="pill"><b>My father</b>Veteran in Nova Scotia. The VAC coverage is his.</div>
+      <div class="pill"><b>My counsellor</b>RCC in BC, not registered with Medavie Blue Cross</div>
+      <div class="pill"><b>Already in hand</b>A letter from my father's psychologist supporting my therapy</div>
+    </div>
+  </section>
+
+  <section class="card gate">
+    <h2>The rule our claim has to meet</h2>
+    <p>VAC pays for my sessions only as <b>part of my father's own treatment or rehabilitation plan</b>, when his psychologist says they are needed for <b>his</b> recovery.</p>
+    <p style="margin:0">So the claim is his, on his file. The letter is the key, and its wording decides a lot.</p>
+  </section>
+
+  <section class="card">
+    <h2>Check the letter</h2>
+    <div class="panel">
+      <div class="progress"><i></i></div><div class="count"></div>
+      <button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Check</span>It links my counselling to my father's recovery<span class="d">It should say my sessions are needed for his treatment outcomes, for the condition VAC covers, and briefly why.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Check</span>It calls my sessions part of his plan<span class="d">Wording like "as part of the Veteran's treatment plan" matters. A letter that only says I need therapy may be refused.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Check</span>It gives the specifics<span class="d">My counsellor's name and RCC credential, sessions every two weeks, and how long this is expected to continue.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Check</span>It carries the identifiers<span class="d">My father's name and VAC file number, and the psychologist's registration number, signature and date.</span></span></button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Our options</h2>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tA" aria-controls="pA" aria-selected="true">A. Claim with receipts<small>I pay, my father claims</small></button>
+      <button role="tab" id="tB" aria-controls="pB" aria-selected="false">B. Direct billing<small>My counsellor registers</small></button>
+    </div>
+    <div class="panel" id="pA" role="tabpanel" aria-labelledby="tA">
+      <div class="progress"><i></i></div><div class="count"></div>
+      <button class="step" aria-pressed="true"><span class="box">✓</span><span class="t"><span class="who">Done</span>Letter from my father's psychologist<span class="d">I already have this. It is the document VAC needs most.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Me</span>Check the letter's wording<span class="d">Use the checklist in the next card. If something is missing, I ask the psychologist for a short addition.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">My father</span>Call for pre-authorization: 1-866-811-6060<span class="d">He calls the Medical Authorization Centre with his VAC card and the letter. The script further down has the questions to ask.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Me</span>Ask my counsellor for receipts<span class="d">One for each session in the last 18 months, showing: counsellor's name, RCC number, date, what the service was, amount, and that it was paid.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">My father</span>Fill in the Treatment Benefits Reimbursement Claim Form<span class="d">The claim goes in under his VAC file. He attaches my receipts and the letter.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">My father</span>Send the claim<span class="d">Through My VAC Account or the Medavie client portal, or by mail: National Reimbursement Centre, PO Box 6700, Moncton NB E1C 0T8.</span></span></button>
+      <div class="caution"><b>Sessions I have already paid for:</b> these are not guaranteed, because they happened before pre-authorization. Send them anyway with the letter and ask for them to be considered.</div>
+    </div>
+    <div class="panel" id="pB" role="tabpanel" aria-labelledby="tB" hidden>
+      <div class="progress"><i></i></div><div class="count"></div>
+      <button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">Me</span>Ask my counsellor to register with Medavie Blue Cross<span class="d">Provider line: 1-888-261-4033, or the online Provider Application form. It costs me nothing.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">My counsellor</span>Confirm an RCC qualifies<span class="d">Medavie checks credentials against VAC's criteria. Approval papers arrive by mail in about two weeks.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">My father</span>Get pre-authorization<span class="d">Same call as in Option A, with the letter.</span></span></button><button class="step" aria-pressed="false"><span class="box">✓</span><span class="t"><span class="who">My counsellor</span>Bill VAC directly<span class="d">Using my father's VAC card number. I stop paying up front and there are no receipts to send.</span></span></button>
+      <div class="note"><b>Why this is worth asking for:</b> it suits sessions every two weeks, and it removes the risk that a non-registered counsellor is refused. We can start Option A at the same time.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>What my father can say on the call</h2>
+    <p class="script">"I'm a VAC client. My psychologist has recommended in writing that my adult child's counselling be part of my treatment plan. I'd like pre-authorization for those sessions."</p>
+    <p style="margin:12px 0 4px"><b>Then ask:</b></p>
+    <ul>
+      <li>Is a Registered Clinical Counsellor in BC an accepted provider?</li>
+      <li>The counsellor isn't registered with Medavie. Can we be reimbursed from receipts?</li>
+      <li>Do sessions my child attends alone qualify, or only joint sessions?</li>
+      <li>Will sessions already paid for be considered?</li>
+      <li>What rate applies, and who receives the payment?</li>
+    </ul>
+    <div class="note">Write down the date, the agent's name and any reference number.</div>
+  </section>
+
+  <section class="card">
+    <h2>Numbers to know</h2>
+    <table>
+      <tr><td>My sessions per year, at one every 2 weeks</td><td>about 26</td></tr>
+      <tr><td>VAC limit per family member, per year (more only in exceptional cases)</td><td>25</td></tr>
+      <tr><td>BC rate VAC lists for a counselling therapist hour (2025 grid)</td><td>$145</td></tr>
+      <tr><td>Time limit to send a claim after a session</td><td>18 months</td></tr>
+    </table>
+    <div class="caution">If my counsellor charges more than the VAC rate, I should expect to keep paying the difference.</div>
+  </section>
+
+  <section class="card">
+    <h2>Not yet confirmed</h2>
+    <ul>
+      <li>Whether VAC accepts the RCC designation in BC. This is not stated publicly.</li>
+      <li>Whether counselling from a non-registered provider can be reimbursed at all.</li>
+      <li>The rate and rules for the "spouse/dependant visit" line, which needs pre-authorization.</li>
+    </ul>
+    <p style="margin:10px 0 0">General VAC line: <b>1-866-522-2122</b></p>
+  </section>
+
+  <p class="src">Sources:
+    <a href="https://www.veterans.gc.ca/en/node/78784">VAC mental health policy</a> ·
+    <a href="https://veterans.gc.ca/eng/financial-support/medical-costs/treatment-benefits/mental-health-benefits">VAC Mental Health Benefits FAQ</a> ·
+    <a href="https://pub.medavie.bluecross.ca/pub/0001/PublicDocuments/VAC%20POC%2012%20BC%20English.pdf">Medavie BC benefit grid</a> ·
+    <a href="https://pub.medavie.bluecross.ca/pub/0001/002/VAC%20Client%20Portal%20FAQ%20Page%20EN.pdf">Medavie client FAQ</a> ·
+    <a href="https://www.veterans.gc.ca/en/mental-and-physical-health/information-healthcare-service-providers/becoming-mental-health-provider">Becoming a provider</a> ·
+    <a href="https://ombudsman-veterans.gc.ca/en/publications/systemic-reviews/mental-health-treatment-benefits-for-family-members">Veterans Ombud report</a> ·
+    <a href="https://www.veterans.gc.ca/en/node/59862">VAC Assistance Service</a>.
+    Checked 1 December 2026. General information, not legal or financial advice.</p>
+</main>
+<script>
+  var tabs = document.querySelectorAll('[role=tab]');
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      tabs.forEach(function(o){
+        var on = o === t;
+        o.setAttribute('aria-selected', on);
+        document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
+      });
+    });
+  });
+  document.querySelectorAll('.panel').forEach(function(p){
+    var steps = p.querySelectorAll('.step');
+    if(!steps.length) return;
+    function update(){
+      var done = p.querySelectorAll('.step[aria-pressed="true"]').length;
+      p.querySelector('.progress i').style.width = (100*done/steps.length) + '%';
+      p.querySelector('.count').textContent = done + ' of ' + steps.length + ' steps done';
+    }
+    steps.forEach(function(s){
+      s.addEventListener('click', function(){
+        s.setAttribute('aria-pressed', s.getAttribute('aria-pressed') !== 'true');
+        update();
+      });
+    });
+    update();
+  });
+</script>
+</body>
+</html>
